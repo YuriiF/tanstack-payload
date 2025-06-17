@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "remote-example": {
+      "command": "npx",
+      "args": [
+        "mcp-remote@latest",
+        "http://localhost:3000/api/sse",
+        "--allow-http",
+        "--debug"
+      ]
+    }
+  }
+}
